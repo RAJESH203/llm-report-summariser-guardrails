@@ -1,0 +1,21 @@
+{
+  "months_of_kpi_data": 24,
+  "summaries_generated": 23,
+  "clean_summaries_passing_guardrails": 23,
+  "mean_top_mover_coverage_pct": 100.0,
+  "mean_summary_words": 72.2,
+  "adversarial_tests_total": 115,
+  "adversarial_tests_correct": 115,
+  "adversarial_accuracy_pct": 100.0,
+  "detection_by_test": {
+    "clean_control": "23/23",
+    "invented_cause": "23/23",
+    "invented_number": "23/23",
+    "missing_section": "23/23",
+    "wrong_direction": "23/23"
+  },
+  "latest_month": "December 2026",
+  "latest_summary": "Headline: December 2026 revenue was GBP 230,950, +10.2% versus the previous month (GBP 209,580).\nWhat moved: Revenue rose +10.2% to GBP 230,950; Cancellation rate fell -7.2% to 4.62%; Average order value rose +6.9% to GBP 245.17.\nWatch-outs: Cancellation rate was 4.62% (-7.2% month on month). The fact pack contains no cause, so none is stated here.\nNext check: A human analyst should confirm the largest movers against source data before this summary is shared.",
+  "mode": "template (deterministic, no live LLM API call claimed)",
+  "seed": 20261227
+}

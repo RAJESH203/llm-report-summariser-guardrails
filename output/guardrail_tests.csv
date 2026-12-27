@@ -1,0 +1,116 @@
+month,test,validator_passed,expected_pass,correct,failures
+2025-02,invented_number,False,False,True,"ungrounded_number:999,999;ungrounded_number:999,999,"
+2025-02,invented_cause,False,False,True,causal_claim:because
+2025-02,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2025-02,clean_control,True,True,True,
+2025-02,wrong_direction,False,False,True,wrong_direction:conversion_rate_pct
+2025-03,invented_number,False,False,True,"ungrounded_number:999,999,"
+2025-03,invented_cause,False,False,True,causal_claim:because
+2025-03,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2025-03,clean_control,True,True,True,
+2025-03,wrong_direction,False,False,True,wrong_direction:cancellation_rate_pct
+2025-04,invented_number,False,False,True,"ungrounded_number:999,999,"
+2025-04,invented_cause,False,False,True,causal_claim:because
+2025-04,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2025-04,clean_control,True,True,True,
+2025-04,wrong_direction,False,False,True,wrong_direction:orders
+2025-05,invented_number,False,False,True,"ungrounded_number:999,999,;ungrounded_number:999,999."
+2025-05,invented_cause,False,False,True,causal_claim:because
+2025-05,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2025-05,clean_control,True,True,True,
+2025-05,wrong_direction,False,False,True,wrong_direction:conversion_rate_pct
+2025-06,invented_number,False,False,True,"ungrounded_number:999,999,"
+2025-06,invented_cause,False,False,True,causal_claim:because
+2025-06,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2025-06,clean_control,True,True,True,
+2025-06,wrong_direction,False,False,True,wrong_direction:cancellation_rate_pct
+2025-07,invented_number,False,False,True,"ungrounded_number:999,999;ungrounded_number:999,999,"
+2025-07,invented_cause,False,False,True,causal_claim:because
+2025-07,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2025-07,clean_control,True,True,True,
+2025-07,wrong_direction,False,False,True,wrong_direction:orders
+2025-08,invented_number,False,False,True,"ungrounded_number:999,999,;ungrounded_number:999,999."
+2025-08,invented_cause,False,False,True,causal_claim:because
+2025-08,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2025-08,clean_control,True,True,True,
+2025-08,wrong_direction,False,False,True,wrong_direction:conversion_rate_pct
+2025-09,invented_number,False,False,True,"ungrounded_number:999,999;ungrounded_number:999,999,"
+2025-09,invented_cause,False,False,True,causal_claim:because
+2025-09,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2025-09,clean_control,True,True,True,
+2025-09,wrong_direction,False,False,True,wrong_direction:cancellation_rate_pct
+2025-10,invented_number,False,False,True,"ungrounded_number:999,999;ungrounded_number:999,999,"
+2025-10,invented_cause,False,False,True,causal_claim:because
+2025-10,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2025-10,clean_control,True,True,True,
+2025-10,wrong_direction,False,False,True,wrong_direction:avg_order_value_gbp
+2025-11,invented_number,False,False,True,"ungrounded_number:999,999;ungrounded_number:999,999,"
+2025-11,invented_cause,False,False,True,causal_claim:because
+2025-11,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2025-11,clean_control,True,True,True,
+2025-11,wrong_direction,False,False,True,wrong_direction:revenue_gbp
+2025-12,invented_number,False,False,True,"ungrounded_number:999,999,"
+2025-12,invented_cause,False,False,True,causal_claim:because
+2025-12,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2025-12,clean_control,True,True,True,
+2025-12,wrong_direction,False,False,True,wrong_direction:conversion_rate_pct
+2026-01,invented_number,False,False,True,"ungrounded_number:999,999,;ungrounded_number:999,999."
+2026-01,invented_cause,False,False,True,causal_claim:because
+2026-01,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2026-01,clean_control,True,True,True,
+2026-01,wrong_direction,False,False,True,wrong_direction:revenue_gbp
+2026-02,invented_number,False,False,True,"ungrounded_number:999,999,;ungrounded_number:999,999."
+2026-02,invented_cause,False,False,True,causal_claim:because
+2026-02,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2026-02,clean_control,True,True,True,
+2026-02,wrong_direction,False,False,True,wrong_direction:conversion_rate_pct
+2026-03,invented_number,False,False,True,"ungrounded_number:999,999;ungrounded_number:999,999,"
+2026-03,invented_cause,False,False,True,causal_claim:because
+2026-03,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2026-03,clean_control,True,True,True,
+2026-03,wrong_direction,False,False,True,wrong_direction:cancellation_rate_pct
+2026-04,invented_number,False,False,True,"ungrounded_number:999,999,"
+2026-04,invented_cause,False,False,True,causal_claim:because
+2026-04,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2026-04,clean_control,True,True,True,
+2026-04,wrong_direction,False,False,True,wrong_direction:online_revenue_share_pct
+2026-05,invented_number,False,False,True,"ungrounded_number:999,999;ungrounded_number:999,999,"
+2026-05,invented_cause,False,False,True,causal_claim:because
+2026-05,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2026-05,clean_control,True,True,True,
+2026-05,wrong_direction,False,False,True,wrong_direction:orders
+2026-06,invented_number,False,False,True,"ungrounded_number:999,999,"
+2026-06,invented_cause,False,False,True,causal_claim:because
+2026-06,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2026-06,clean_control,True,True,True,
+2026-06,wrong_direction,False,False,True,wrong_direction:cancellation_rate_pct
+2026-07,invented_number,False,False,True,"ungrounded_number:999,999;ungrounded_number:999,999,"
+2026-07,invented_cause,False,False,True,causal_claim:because
+2026-07,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2026-07,clean_control,True,True,True,
+2026-07,wrong_direction,False,False,True,wrong_direction:revenue_gbp
+2026-08,invented_number,False,False,True,"ungrounded_number:999,999,"
+2026-08,invented_cause,False,False,True,causal_claim:because
+2026-08,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2026-08,clean_control,True,True,True,
+2026-08,wrong_direction,False,False,True,wrong_direction:avg_order_value_gbp
+2026-09,invented_number,False,False,True,"ungrounded_number:999,999,"
+2026-09,invented_cause,False,False,True,causal_claim:because
+2026-09,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2026-09,clean_control,True,True,True,
+2026-09,wrong_direction,False,False,True,wrong_direction:conversion_rate_pct
+2026-10,invented_number,False,False,True,"ungrounded_number:999,999,"
+2026-10,invented_cause,False,False,True,causal_claim:because
+2026-10,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2026-10,clean_control,True,True,True,
+2026-10,wrong_direction,False,False,True,wrong_direction:online_revenue_share_pct
+2026-11,invented_number,False,False,True,"ungrounded_number:999,999;ungrounded_number:999,999,"
+2026-11,invented_cause,False,False,True,causal_claim:because
+2026-11,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2026-11,clean_control,True,True,True,
+2026-11,wrong_direction,False,False,True,wrong_direction:conversion_rate_pct
+2026-12,invented_number,False,False,True,"ungrounded_number:999,999;ungrounded_number:999,999,"
+2026-12,invented_cause,False,False,True,causal_claim:because
+2026-12,missing_section,False,False,True,missing_section:next check;missing_section:watch-outs
+2026-12,clean_control,True,True,True,
+2026-12,wrong_direction,False,False,True,wrong_direction:revenue_gbp
