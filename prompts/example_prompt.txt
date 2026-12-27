@@ -1,0 +1,141 @@
+SYSTEM:
+You are a reporting assistant. Write a short executive
+summary using ONLY the facts in the fact pack provided.
+Rules:
+1. Every number you write must appear in the fact pack, exactly as given.
+2. Never explain why a metric moved. No causes, no speculation.
+3. Direction words (rose, fell, grew, dropped) must match the direction
+   field of that fact.
+4. Structure: Headline, What moved, Watch-outs, Next check.
+5. Maximum 160 words. If a fact is missing, say it is not available.
+A human analyst reviews your draft before it is sent.
+
+USER:
+Fact pack:
+{
+  "month": "2026-12",
+  "month_label": "December 2026",
+  "facts": [
+    {
+      "id": "revenue_gbp_2026-12",
+      "metric": "revenue_gbp",
+      "label": "Revenue",
+      "kind": "gbp",
+      "value": 230950.14,
+      "value_text": "GBP 230,950",
+      "prev_value": 209580.2,
+      "prev_text": "GBP 209,580",
+      "mom_pct": 10.2,
+      "mom_text": "+10.2%",
+      "direction": "up",
+      "yoy_pct": 21.93,
+      "yoy_text": "+21.9%"
+    },
+    {
+      "id": "orders_2026-12",
+      "metric": "orders",
+      "label": "Orders",
+      "kind": "int",
+      "value": 942.0,
+      "value_text": "942",
+      "prev_value": 914.0,
+      "prev_text": "914",
+      "mom_pct": 3.06,
+      "mom_text": "+3.1%",
+      "direction": "up",
+      "yoy_pct": 8.53,
+      "yoy_text": "+8.5%"
+    },
+    {
+      "id": "avg_order_value_gbp_2026-12",
+      "metric": "avg_order_value_gbp",
+      "label": "Average order value",
+      "kind": "gbp",
+      "value": 245.17,
+      "value_text": "GBP 245.17",
+      "prev_value": 229.3,
+      "prev_text": "GBP 229.30",
+      "mom_pct": 6.92,
+      "mom_text": "+6.9%",
+      "direction": "up",
+      "yoy_pct": 12.35,
+      "yoy_text": "+12.3%"
+    },
+    {
+      "id": "conversion_rate_pct_2026-12",
+      "metric": "conversion_rate_pct",
+      "label": "Conversion rate",
+      "kind": "pct",
+      "value": 3.74,
+      "value_text": "3.74%",
+      "prev_value": 3.86,
+      "prev_text": "3.86%",
+      "mom_pct": -3.11,
+      "mom_text": "-3.1%",
+      "direction": "down",
+      "yoy_pct": 5.35,
+      "yoy_text": "+5.3%"
+    },
+    {
+      "id": "cancellation_rate_pct_2026-12",
+      "metric": "cancellation_rate_pct",
+      "label": "Cancellation rate",
+      "kind": "pct",
+      "value": 4.62,
+      "value_text": "4.62%",
+      "prev_value": 4.98,
+      "prev_text": "4.98%",
+      "mom_pct": -7.23,
+      "mom_text": "-7.2%",
+      "direction": "down",
+      "yoy_pct": -4.55,
+      "yoy_text": "-4.5%"
+    },
+    {
+      "id": "online_revenue_share_pct_2026-12",
+      "metric": "online_revenue_share_pct",
+      "label": "Online revenue share",
+      "kind": "pct",
+      "value": 56.2,
+      "value_text": "56.20%",
+      "prev_value": 56.8,
+      "prev_text": "56.80%",
+      "mom_pct": -1.06,
+      "mom_text": "-1.1%",
+      "direction": "down",
+      "yoy_pct": 11.07,
+      "yoy_text": "+11.1%"
+    }
+  ],
+  "top_movers": [
+    "revenue_gbp_2026-12",
+    "cancellation_rate_pct_2026-12",
+    "avg_order_value_gbp_2026-12"
+  ],
+  "allowed_numbers": [
+    1.06,
+    3.06,
+    3.11,
+    3.74,
+    3.86,
+    4.55,
+    4.62,
+    4.98,
+    5.35,
+    6.92,
+    7.23,
+    8.53,
+    10.2,
+    11.07,
+    12.35,
+    21.93,
+    56.2,
+    56.8,
+    229.3,
+    245.17,
+    914.0,
+    942.0,
+    209580.2,
+    230950.14
+  ]
+}
