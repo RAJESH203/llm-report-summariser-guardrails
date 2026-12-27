@@ -1,0 +1,16 @@
+file,column,type,description
+data/kpi_monthly.csv,month,date,First day of the reporting month (synthetic)
+data/kpi_monthly.csv,orders,integer,Synthetic completed orders in the month
+data/kpi_monthly.csv,revenue_gbp,decimal,Synthetic revenue in GBP (orders multiplied by average order value)
+data/kpi_monthly.csv,avg_order_value_gbp,decimal,Synthetic average order value in GBP
+data/kpi_monthly.csv,conversion_rate_pct,decimal,Synthetic conversion rate as a percentage
+data/kpi_monthly.csv,cancellation_rate_pct,decimal,Synthetic cancellation rate as a percentage
+data/kpi_monthly.csv,online_revenue_share_pct,decimal,Synthetic share of revenue from online as a percentage
+output/fact_packs.json,facts,array,Checked facts per month: value, previous value, month-on-month and year-on-year change, direction
+output/evaluation.csv,month,string,Summary month evaluated
+output/evaluation.csv,words,integer,Word count of the generated summary
+output/evaluation.csv,guardrail_pass,boolean,True if the validator found no failures
+output/evaluation.csv,top_mover_coverage,decimal,Share of the top 3 movers named in the summary
+output/guardrail_tests.csv,test,string,Corruption applied: clean_control, invented_number, invented_cause, wrong_direction or missing_section
+output/guardrail_tests.csv,correct,boolean,True if the validator decision matched the expected pass or fail
+output/guardrail_tests.csv,failures,string,Guardrail failure codes raised by the validator
